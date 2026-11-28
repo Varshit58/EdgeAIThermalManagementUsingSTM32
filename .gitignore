@@ -1,0 +1,22 @@
+
+**/packages/
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Datasets and generated tabular results
+*.csv
+
+# Model artifacts and downloaded archives
+*.joblib
+*.pkl
+*.zip
+
+# Generated reports, plots, and predictions
+/outputs/
+*.png
+/training_summary.txt
+/python -m pip install pandas scikit-lear.txt

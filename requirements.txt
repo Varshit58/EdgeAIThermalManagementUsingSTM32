@@ -1,0 +1,9 @@
+# Edge AI-Based Intelligent Thermal Management System
+# Dependencies for ML Model Training, Evaluation, Real-Time Inference, and UART Hardware Communication
+numpy>=1.23.0
+pandas>=1.5.0
+scikit-learn>=1.2.0
+joblib>=1.2.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+pyserial>=3.5
